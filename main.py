@@ -9,6 +9,8 @@ corrections included.
 
 import os
 
+# Why this line works: the name opens it, the measured economy is the
+# concrete claim, and "corrected in public" is the trust worth remembering.
 TAGLINE = "Nightshift: the real x402 payments economy, measured on-chain, corrected in public."
 
 MAX_CHARS = 100
